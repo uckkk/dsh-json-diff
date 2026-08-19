@@ -1,0 +1,14 @@
+{
+  "name": "dsh-json-diff",
+  "version": "0.1.0",
+  "description": "JSON 语义对比：深比较两个 JSON，返回新增/删除/变更的键路径",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": { ".": "./lib/index.js", "./cordis.patch.yml": "./cordis.patch.yml", "./package.json": "./package.json" },
+  "files": ["lib/index.js", "cordis.patch.yml", "README.md", "LICENSE"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "json", "diff", "对比"],
+  "author": "istone <ad571@qq.com>",
+  "license": "MIT",
+  "peerDependencies": { "@deepseek-ai/cordis": "^4.0.1", "@deepseek-ai/dsh-tools": ">=0.1.0-rc.6" }
+}
